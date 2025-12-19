@@ -18,8 +18,8 @@ const Header = () => {
     return () => document.removeEventListener("click", handelcloseSetting);
   }, []);
   return (
-    <div className="bg-gradient-to-r from-green-300 to-green-50">
-      <div className="flex justify-between container  mx-auto">
+    <div className="bg-gradient-to-r from-amber-100 flex to-green-100 min-h-20 fixed top-0 left-0 right-0">
+      <div className="flex justify-between container mx-auto px-4 my-auto">
         <div className=" flex items-center">
           <ClipboardDocumentListIcon className="w-10 h-10 text-gray-600 " />
         </div>

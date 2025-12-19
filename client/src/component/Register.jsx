@@ -62,7 +62,7 @@ const Register = ({ setIsForm }) => {
                   onClick={() => {
                     handelShowPassword(false);
                   }}
-                  className="h-6 w-6 text-gray-500 mr-2 cursor-pointer hover:text-gray-700"
+                  className="h-6 w-6 text-gray-700 mr-2 cursor-pointer"
                 />
               ) : (
                 <EyeSlashIcon
@@ -91,7 +91,7 @@ const Register = ({ setIsForm }) => {
                   onClick={() => {
                     handelConfrimPassword(false);
                   }}
-                  className="h-6 w-6 text-gray-500 mr-2 cursor-pointer hover:text-gray-700"
+                  className="h-6 w-6 text-gray-700 mr-2 cursor-pointer"
                 />
               ) : (
                 <EyeSlashIcon
